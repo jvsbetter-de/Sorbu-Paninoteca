@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorbu Paninoteca | Tuscan Sandwiches in Portland, Oregon</title>
+<meta name="description" content="Sorbu Paninoteca serves Tuscan-style sandwiches with bread baked daily in house, from a food truck at 5011-B NE 42nd Ave, Portland, Oregon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;700&family=Gochi+Hand&display=swap" rel="stylesheet">
+<link rel="icon" href="images/logo.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="#top" class="brand-sm" aria-label="Sorbu Paninoteca home"><img src="images/logo.png" alt="Sorbu Paninoteca" width="225" height="225"></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="side"><i></i><i></i></button>
+</header>
+
+<aside class="side" id="side">
+  <a href="#top" class="brand" aria-label="Sorbu Paninoteca home"><img src="images/logo.png" alt="Sorbu Paninoteca" width="225" height="225"></a>
+  <nav aria-label="Main">
+    <a href="#about" data-spy="about"><i>01</i>Story</a>
+    <a href="#menu" data-spy="menu"><i>02</i>Menu</a>
+    <a href="#gallery" data-spy="gallery"><i>03</i>Gallery</a>
+    <a href="#visit" data-spy="visit"><i>04</i>Visit</a>
+  </nav>
+  <div class="side-foot">
+    <p class="status" id="status"><span class="dot"></span><span id="statusText">See hours below</span></p>
+    <a class="side-link" href="tel:+15035936784">Call / text<br><b>(503) 593-6784</b></a>
+    <a class="side-link" href="https://www.instagram.com/sorbu.pdx/" target="_blank" rel="noopener">Instagram<br><b>@sorbu.pdx</b></a>
+  </div>
+</aside>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow reveal">Portland, Oregon · Since 2020</p>
+    <h1 class="reveal">Tuscan sandwiches, <em>baked daily.</em></h1>
+    <p class="lede reveal">Sorbu Paninoteca is a food truck in Northeast Portland serving sandwiches on bread we bake in house every day.</p>
+    <div class="cta reveal">
+      <a href="#menu" class="btn">See the Menu</a>
+      <a href="#visit" class="btn btn-line">Hours &amp; Location</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <figure class="arch reveal"><img src="images/hero.jpg" alt="A sandwich on focaccia with garlic bread on a wooden table in front of the red Sorbu truck" loading="eager" decoding="async"></figure>
+    <figure class="pill reveal"><img src="images/pill.jpg" alt="A sandwich on black ciabatta with pickled peppers and herb sauce" loading="eager" decoding="async"></figure>
+    <svg class="seal" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98" fill="#f1c232"/><defs><path id="ring" d="M100,100 m-70,0 a70,70 0 1,1 140,0 a70,70 0 1,1 -140,0"/></defs><text font-family="Figtree,Arial,sans-serif" font-weight="700" font-size="15" letter-spacing="3" fill="#1f3a28"><textPath href="#ring" textLength="425" lengthAdjust="spacing">BAKED DAILY IN HOUSE ✦ NO SEED OILS ✦ </textPath></text><text x="100" y="118" text-anchor="middle" font-family="'Young Serif',Georgia,serif" font-size="52" fill="#c8402c">S</text></svg>
+  </div>
+</section>
+
+<ul class="ribbon" aria-label="Our approach">
+  <li>All bread baked daily in house</li>
+  <li>No seed oils</li>
+  <li>Local foraged</li>
+  <li>Organic as possible</li>
+</ul>
+
+<section class="about section" id="about">
+  <div class="about-text">
+    <p class="eyebrow reveal">01 · Our Story</p>
+    <p class="big reveal">A <em>paninoteca</em> is an Italian sandwich shop. Ours is a truck in Northeast Portland, and everything we make starts with the bread.</p>
+    <div class="cols reveal">
+      <p>We serve Tuscan-style sandwiches, soups, salads and sides, with sourdough focaccia and other breads baked fresh every day in house.</p>
+      <p>Our menu changes with the seasons, with seasonal foraged flavors in the drinks. Everything is made with love and intention.</p>
+    </div>
+    <dl class="facts reveal">
+      <div><dt>2020</dt><dd>Serving Portland</dd></div>
+      <div><dt>Daily</dt><dd>Bread baked in house</dd></div>
+      <div><dt>Seasonal</dt><dd>Menu that rotates</dd></div>
+    </dl>
+  </div>
+  <figure class="circle reveal"><img src="images/about.jpg" alt="Pasta with ragù and parsley beside two pieces of toasted bread" loading="lazy" decoding="async"></figure>
+</section>
+
+<section class="menu section" id="menu">
+  <div class="menu-head">
+    <p class="eyebrow reveal">02 · The Menu</p>
+    <h2 class="reveal">What's <em>cooking</em></h2>
+    <p class="note reveal">Our menu changes often. For the latest, follow us on Instagram.</p>
+  </div>
+  <div class="tabs reveal" role="tablist" aria-label="Menus">
+    <button role="tab" class="on" id="tab-print" data-tab="print" aria-selected="true" aria-controls="print">Printed menu <small>10/29/26</small></button>
+    <button role="tab" id="tab-chalk" data-tab="chalk" aria-selected="false" aria-controls="chalk">On the chalkboard</button>
+  </div>
+
+  <div class="panel on" id="print" role="tabpanel" aria-labelledby="tab-print">
+    <div class="paper">
+      <div class="col">
+        <h3>Sandwiches</h3>
+        <div class="row"><h4>Salciccia</h4><i></i><b>$17</b><p>Fennel &amp; rosemary sausage, fried garlic nepitella mayo, pickled red onions, organic greens &amp; caper salsa verde on sourdough focaccia.</p></div>
+        <div class="row"><h4>5&amp;5</h4><i></i><b>$14</b><p>Torta di ceci, crispy &amp; soft chickpea flour “pancake” on pan francese.</p><p class="add">Add burrata <span>+$3</span></p><p class="add">Add prosciutto <span>+$3</span></p></div>
+        <div class="row"><h4>Tinned Fish</h4><i></i><b>$17</b><p>Wild caught sardines, marinated delicata squash, arugula, pickled charred scallion &amp; chili crisp.</p></div>
+        <div class="row"><h4>Vegetariano</h4><i></i><b>$16</b><p>Roasted cauliflower, chickpea kabocha spread, arugula pesto, pickled onion &amp; radish on puffy sourdough.</p></div>
+        <div class="row"><h4>Entrée</h4><i></i><b>$17</b><p>Preserved lemon chicken &amp; chickpea stew w/ shallot &amp; cabbage.</p></div>
+      </div>
+      <div class="col">
+        <div class="row top"><h4>Salad</h4><i></i><b>$16</b><p>Charred cabbage, buckwheat, apple, shaved celery, sultanas, parmigiano &amp; smoked almond apple vin served w/ sourdough focaccia.</p></div>
+        <div class="row top"><h4>Dolce</h4><i></i><b>$9</b><p>Kabocha squash cake w/ spiced cream cheese frosting, olive oil, and smoked corn crumble.</p></div>
+        <h3>Sides</h3>
+        <div class="row"><h4>Focaccia</h4><i></i><b>$4</b><p>W/ sea salt &amp; olive oil.</p></div>
+        <div class="row"><h4>Torta di Ceci</h4><i></i><b>$6</b><p>Crispy &amp; soft chickpea flour “pancake.”</p></div>
+        <h3>Drinks</h3>
+        <p class="plain">Seasonal foraged flavors.</p>
+      </div>
+      <p class="paper-foot">Made with love and intention · All bread baked daily in house · No seed oils · Local foraged · Organic as possible</p>
+    </div>
+  </div>
+
+  <div class="panel" id="chalk" role="tabpanel" aria-labelledby="tab-chalk" hidden>
+    <div class="board">
+      <div class="crow wide c1"><p><b>Porchetta:</b> Fennel &amp; rosemary seasoned pork belly, fried garlic nepitella mayo, pickled red onions, parsley &amp; caper salsa verde &amp; greens on sourdough focaccia.</p><span class="pr">$17</span></div>
+      <div class="crow wide c2"><p><b>5e5:</b> Torta di ceci, marinated &amp; roasted cauliflower on pan francese.</p><p class="sub">✱ Add burrata · 3<br>✱ Add tinned fish · 4</p><span class="pr">$14</span></div>
+      <div class="crow wide c3"><p><b>Smoked Chicken Salad:</b> Smoked chicken thighs, celery, grilled grapes, red onion, tarragon, pickled apple &amp; Oregon hazelnuts.</p><span class="pr">$17</span></div>
+      <div class="two">
+        <div>
+          <div class="crow c4"><p><b>Entrée:</b> Bolognese over toasted sourdough focaccia w/ fried egg, parmigiano &amp; anchovy chili crisp.</p><span class="pr">$19</span></div>
+          <div class="crow c5"><p><b>Zuppa:</b> Carrot &amp; sweet potato w/ preserved lemon &amp; fried shallots.</p><span class="pr">$7</span></div>
+          <div class="crow c6"><p><b>Drinks:</b><br>Staghorn sumac &amp; ginger<br>Lovage lemonade<br>Sweet woodruff orange</p><span class="pr">$4</span></div>
+        </div>
+        <div>
+          <div class="crow c7"><p><b>Insalata:</b> Farro, apple, celery, charred cabbage, sultanas, parmigiano w/ smoked almond apple vinaigrette, served w/ toasted focaccia.</p><span class="pr">$16</span></div>
+          <div class="crow c8"><p><b>Torta di Ceci:</b> Crispy &amp; soft chickpea flour thin pancake w/ black pepper.</p><p class="sub">✱ Add marinated eggplant · 3</p><span class="pr">$6</span></div>
+          <div class="crow c9"><p><b>Focaccia:</b> Sourdough focaccia w/ olive oil &amp; sea salt.</p><span class="pr">$4</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="center reveal"><a class="btn btn-yellow" href="https://www.instagram.com/sorbu.pdx/" target="_blank" rel="noopener">Latest Menu on Instagram</a></p>
+</section>
+
+<section class="gallery section" id="gallery">
+  <div class="g-head">
+    <div>
+      <p class="eyebrow reveal">03 · Gallery</p>
+      <h2 class="reveal">Fresh from <em>the truck</em></h2>
+    </div>
+    <div class="arrows reveal"><button id="prev" aria-label="Previous photos">←</button><button id="next" aria-label="Next photos">→</button></div>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Photo gallery, scroll sideways">
+    <figure class="s-arch"><img src="images/g-sandwich.jpg" alt="A sandwich on focaccia with greens in a terracotta bowl" loading="lazy" decoding="async"></figure>
+    <figure class="s-wide"><img src="images/g-sign.jpg" alt="The yellow Sorbu sign on the red truck, framed by wooden shutters" loading="lazy" decoding="async"></figure>
+    <figure class="s-circle"><img src="images/g-potatoes.jpg" alt="Crisp roasted potatoes on a terracotta plate" loading="lazy" decoding="async"></figure>
+    <figure class="s-pill"><img src="images/g-black.jpg" alt="A sandwich on black ciabatta piled with pickled peppers and herb sauce" loading="lazy" decoding="async"></figure>
+    <figure class="s-arch"><img src="images/g-toast.jpg" alt="Two pieces of toasted bread" loading="lazy" decoding="async"></figure>
+    <figure class="s-wide"><img src="images/g-bread.jpg" alt="Garlic bread and a dipping sauce on a wooden table" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
+
+<section class="visit section" id="visit">
+  <div class="ticket reveal">
+    <p class="eyebrow">04 · Visit</p>
+    <h2>Find the <em>truck</em></h2>
+    <p class="status big-status" id="status2"><span class="dot"></span><span id="statusText2">See hours below</span></p>
+    <dl>
+      <dt>Address</dt>
+      <dd><a href="https://www.google.com/maps/search/?api=1&query=5011-B+NE+42nd+Ave+Portland+OR+97218" target="_blank" rel="noopener">5011-B NE 42nd Ave<br>Portland, OR 97218</a><small>Located in Taqueria Los Pepitos Locos</small></dd>
+      <dt>Call or text</dt>
+      <dd><a href="tel:+15035936784">(503) 593-6784</a></dd>
+      <dt>Instagram</dt>
+      <dd><a href="https://www.instagram.com/sorbu.pdx/" target="_blank" rel="noopener">@sorbu.pdx</a></dd>
+    </dl>
+    <table class="hours" aria-label="Opening hours">
+      <tr data-d="1"><th>Monday</th><td>Closed</td></tr>
+      <tr data-d="2"><th>Tuesday</th><td>Closed</td></tr>
+      <tr data-d="3"><th>Wednesday</th><td>4–7 PM</td></tr>
+      <tr data-d="4"><th>Thursday</th><td>12–7 PM</td></tr>
+      <tr data-d="5"><th>Friday</th><td>12–7 PM</td></tr>
+      <tr data-d="6"><th>Saturday</th><td>12–7 PM</td></tr>
+      <tr data-d="0"><th>Sunday</th><td>Closed</td></tr>
+    </table>
+    <p class="fine">Hours can change. Check Instagram for the latest.</p>
+    <div class="cta">
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=5011-B+NE+42nd+Ave+Portland+OR+97218" target="_blank" rel="noopener">Get Directions</a>
+      <a class="btn btn-line-dark" href="tel:+15035936784">Call / Text</a>
+    </div>
+  </div>
+  <div class="map reveal" id="map">
+    <iframe title="Map to Sorbu Paninoteca, 5011-B NE 42nd Ave, Portland" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=5011-B+NE+42nd+Ave,+Portland,+OR+97218&output=embed"></iframe>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p class="word" aria-hidden="true">SORBU</p>
+  <div class="f-grid">
+    <div><img class="f-logo" src="images/logo.png" alt="Sorbu Paninoteca" width="225" height="225" loading="lazy"><p>Tuscan sandwiches · Portland, Oregon</p></div>
+    <nav aria-label="Footer"><a href="#about">Story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></nav>
+    <div class="f-contact">
+      <a href="tel:+15035936784">(503) 593-6784</a>
+      <a href="https://www.instagram.com/sorbu.pdx/" target="_blank" rel="noopener">Instagram @sorbu.pdx</a>
+      <span>5011-B NE 42nd Ave, Portland, OR 97218</span>
+    </div>
+  </div>
+  <p class="copy">© <span id="yr"></span> Sorbu Paninoteca. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
